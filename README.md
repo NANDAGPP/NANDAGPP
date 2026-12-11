@@ -27,7 +27,7 @@ Information Systems student at Universitas Negeri Surabaya (UNESA), Indonesia. I
 | Project | What it is | Stack |
 | --- | --- | --- |
 | [IndoSafe-Adv](https://github.com/NANDAGPP/indosafe-adv) | Jailbreak safety benchmark for LLMs in Indonesian, Javanese, and code-switching, with a gated [Hugging Face dataset](https://huggingface.co/datasets/NandaGPR/indosafe-adv) | Python, LLM evaluation, statistics |
-| [Forecastforlyfe](https://github.com/NANDAGPP/skripsi-forecast-crypto) | Undergraduate thesis app: price forecasts and risk measures for BTC, ETH, and BNB, built to study how people understand model outputs · [live](https://forecatforlyfe-app.vercel.app) | Next.js, TypeScript |
+| [Forecastforlyfe](https://github.com/NANDAGPP/forecastforlyfe) | Undergraduate thesis app: next-day price forecasts and portfolio Value at Risk for BTC, ETH, and BNB. The calculation engine implements my paper accepted in Equivalent: Jurnal Ilmiah Sosial Teknik (SINTA 2) · [live](https://forecatforlyfe-app.vercel.app) | Next.js, TypeScript, FastAPI, PyTorch, XGBoost |
 | [Asset lending system](https://github.com/NANDAGPP/peminjaman-bina-marga) | Asset lending and issue reporting system for the East Java Public Works office (Dinas PU Bina Marga) | React, TypeScript, Vite, Tailwind CSS, Vitest |
 | [GenBridge](https://github.com/NANDAGPP/GenBridge) | Mentorship and story-sharing platform that connects lonely older adults with stressed young people · [live](https://gen-bridge-seven.vercel.app) | Next.js, Socket.IO |
 | [CryptoVault](https://github.com/NANDAGPP/Cryptomarket) | Real-time cryptocurrency dashboard with portfolio tracking and ML price forecasting · [live](https://nandagpp.github.io/Cryptomarket/) | JavaScript, data visualization |
