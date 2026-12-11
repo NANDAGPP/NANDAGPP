@@ -1,4 +1,4 @@
-<img src="./assets/banner-blue.svg" alt="Nanda Gustisyah Putra Pratama: AI Engineer, Machine Learning, Software Engineer" width="100%" />
+<img src="./assets/banner-animated.svg" alt="Nanda Gustisyah Putra Pratama: AI Engineer, Machine Learning, Software Engineer" width="100%" />
 
 <p align="center">
   🤖 Machine Learning | 🛡️ LLM Safety Evaluation | 📊 Data Analytics | 🌐 Web Development
@@ -10,7 +10,7 @@
   <a href="https://huggingface.co/NandaGPR"><img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" /></a>
 </p>
 
-<img src="./assets/divider.svg" alt="" width="100%" />
+<img src="./assets/divider-animated.svg" alt="" width="100%" />
 
 ## 👨‍💻 About me
 
@@ -20,7 +20,7 @@ Information Systems student at Universitas Negeri Surabaya (UNESA), Indonesia. I
 - 📍 Based in Surabaya, Indonesia
 - 💼 Open to internships and junior roles in AI/ML and software engineering
 
-<img src="./assets/divider.svg" alt="" width="100%" />
+<img src="./assets/divider-animated.svg" alt="" width="100%" />
 
 ## 🚀 Featured projects
 
@@ -33,7 +33,7 @@ Information Systems student at Universitas Negeri Surabaya (UNESA), Indonesia. I
 | [CryptoVault](https://github.com/NANDAGPP/Cryptomarket) | Real-time cryptocurrency dashboard with portfolio tracking and ML price forecasting · [live](https://nandagpp.github.io/Cryptomarket/) | JavaScript, data visualization |
 | [F1 Singapore GP prediction](https://github.com/NANDAGPP/F1-Race-Prediction-) | Probabilistic win-probability model for the Formula 1 Singapore Grand Prix · [live](https://nandagpp.github.io/F1-Race-Prediction-/) | JavaScript, probability modelling |
 
-<img src="./assets/divider.svg" alt="" width="100%" />
+<img src="./assets/divider-animated.svg" alt="" width="100%" />
 
 ## 🛠️ Tech stack
 
@@ -82,7 +82,7 @@ Information Systems student at Universitas Negeri Surabaya (UNESA), Indonesia. I
   <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama" />
 </p>
 
-<img src="./assets/divider.svg" alt="" width="100%" />
+<img src="./assets/divider-animated.svg" alt="" width="100%" />
 
 ## 📫 Contact
 
