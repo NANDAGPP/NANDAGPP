@@ -5,7 +5,6 @@
 </p>
 
 <p align="center">
-  <a href="https://nandagpp.github.io/Portofolio-Project-2026/"><img src="https://img.shields.io/badge/Portfolio-1E88E5?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/nanda-gustisyah"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
   <a href="https://huggingface.co/NandaGPR"><img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" /></a>
 </p>
@@ -29,9 +28,6 @@ Information Systems student at Universitas Negeri Surabaya (UNESA), Indonesia. I
 | [IndoSafe-Adv](https://github.com/NANDAGPP/indosafe-adv) | Jailbreak safety benchmark for LLMs in Indonesian, Javanese, and code-switching, with a gated [Hugging Face dataset](https://huggingface.co/datasets/NandaGPR/indosafe-adv) | Python, LLM evaluation, statistics |
 | [Forecastforlyfe](https://github.com/NANDAGPP/forecastforlyfe) | Undergraduate thesis app: next-day price forecasts and portfolio Value at Risk for BTC, ETH, and BNB. The calculation engine implements my paper accepted in Equivalent: Jurnal Ilmiah Sosial Teknik (SINTA 2) · [live](https://forecatforlyfe-app.vercel.app) | Next.js, TypeScript, FastAPI, PyTorch, XGBoost |
 | [Asset lending system](https://github.com/NANDAGPP/peminjaman-bina-marga) | Asset lending and issue reporting system for the East Java Public Works office (Dinas PU Bina Marga) | React, TypeScript, Vite, Tailwind CSS, Vitest |
-| [GenBridge](https://github.com/NANDAGPP/GenBridge) | Mentorship and story-sharing platform that connects lonely older adults with stressed young people · [live](https://gen-bridge-seven.vercel.app) | Next.js, Socket.IO |
-| [CryptoVault](https://github.com/NANDAGPP/Cryptomarket) | Real-time cryptocurrency dashboard with portfolio tracking and ML price forecasting · [live](https://nandagpp.github.io/Cryptomarket/) | JavaScript, data visualization |
-| [F1 Singapore GP prediction](https://github.com/NANDAGPP/F1-Race-Prediction-) | Probabilistic win-probability model for the Formula 1 Singapore Grand Prix · [live](https://nandagpp.github.io/F1-Race-Prediction-/) | JavaScript, probability modelling |
 
 <img src="./assets/divider-animated.svg" alt="" width="100%" />
 
@@ -87,7 +83,6 @@ Information Systems student at Universitas Negeri Surabaya (UNESA), Indonesia. I
 ## 📫 Contact
 
 <p align="center">
-  <a href="https://nandagpp.github.io/Portofolio-Project-2026/"><img src="https://img.shields.io/badge/Portfolio-1E88E5?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/nanda-gustisyah"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
   <a href="https://huggingface.co/NandaGPR"><img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" /></a>
 </p>
