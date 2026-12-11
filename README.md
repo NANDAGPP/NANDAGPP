@@ -1,4 +1,4 @@
-<img src="./assets/profile-banner.svg" alt="Nanda Gustisyah Putra Pratama: AI Engineer, Machine Learning, Software Engineer" width="100%" />
+<img src="./assets/banner-blue.svg" alt="Nanda Gustisyah Putra Pratama: AI Engineer, Machine Learning, Software Engineer" width="100%" />
 
 <p align="center">
   🤖 Machine Learning | 🛡️ LLM Safety Evaluation | 📊 Data Analytics | 🌐 Web Development
