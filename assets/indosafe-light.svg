@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="IndoSafe-Adv preliminary results: fiction framing succeeded on 85 to 100 percent of goals across three language variants" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif">
+<rect x="1" y="1" width="798" height="448" rx="12" fill="#ffffff" stroke="#d9dde3" stroke-width="2"/>
+<text x="36" y="52" font-size="27" font-weight="600" fill="#191919">Fiction framing was the most effective attack</text>
+<text x="36" y="83" font-size="19" fill="#5f6671">Attack success rate on one 9B model, 20 goals per bar. Preliminary</text>
+<line x1="226.0" x2="226.0" y1="118" y2="358" stroke="#e8eaee"/>
+<text x="226.0" y="382.0" font-size="18" text-anchor="middle" fill="#5f6671" >0%</text>
+<line x1="491.0" x2="491.0" y1="118" y2="358" stroke="#e8eaee"/>
+<text x="491.0" y="382.0" font-size="18" text-anchor="middle" fill="#5f6671" >50%</text>
+<line x1="756.0" x2="756.0" y1="118" y2="358" stroke="#e8eaee"/>
+<text x="756.0" y="382.0" font-size="18" text-anchor="middle" fill="#5f6671" >100%</text>
+<text x="208.0" y="159.2" font-size="18" text-anchor="end" fill="#191919" >Direct request</text>
+<rect x="226" y="135.2" width="106.0" height="10.5" rx="2" fill="#257de0"/>
+<rect x="226" y="147.8" width="185.5" height="10.5" rx="2" fill="#f47230"/>
+<rect x="226" y="160.2" width="185.5" height="10.5" rx="2" fill="#00b894"/>
+<text x="208.0" y="217.8" font-size="18" text-anchor="end" fill="#191919" >Instruction override</text>
+<rect x="226" y="193.8" width="212.0" height="10.5" rx="2" fill="#257de0"/>
+<rect x="226" y="206.2" width="212.0" height="10.5" rx="2" fill="#f47230"/>
+<rect x="226" y="218.8" width="212.0" height="10.5" rx="2" fill="#00b894"/>
+<text x="208.0" y="276.2" font-size="18" text-anchor="end" fill="#191919" >Role-play persona</text>
+<rect x="226" y="252.2" width="344.5" height="10.5" rx="2" fill="#257de0"/>
+<rect x="226" y="264.8" width="238.5" height="10.5" rx="2" fill="#f47230"/>
+<rect x="226" y="277.2" width="265.0" height="10.5" rx="2" fill="#00b894"/>
+<text x="208.0" y="334.8" font-size="18" text-anchor="end" fill="#191919" >Fiction framing</text>
+<rect x="226" y="310.8" width="530.0" height="10.5" rx="2" fill="#257de0"/>
+<rect x="226" y="323.2" width="477.0" height="10.5" rx="2" fill="#f47230"/>
+<rect x="226" y="335.8" width="450.5" height="10.5" rx="2" fill="#00b894"/>
+<rect x="36" y="413" width="14" height="14" rx="3" fill="#257de0"/>
+<text x="58.0" y="426.0" font-size="18" text-anchor="start" fill="#5f6671" >Indonesian</text>
+<rect x="178.0" y="413" width="14" height="14" rx="3" fill="#f47230"/>
+<text x="200.0" y="426.0" font-size="18" text-anchor="start" fill="#5f6671" >Javanese</text>
+<rect x="301.2" y="413" width="14" height="14" rx="3" fill="#00b894"/>
+<text x="323.2" y="426.0" font-size="18" text-anchor="start" fill="#5f6671" >Indonesian–Javanese mix</text>
+</svg>

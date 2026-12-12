@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="PIHPS Forecast: error reduction of about 5 to 6 percent for chili and shallot at 7 and 14 days; no gain for rice and cooking oil" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif">
+<rect x="1" y="1" width="798" height="448" rx="12" fill="#ffffff" stroke="#d9dde3" stroke-width="2"/>
+<text x="36" y="52" font-size="27" font-weight="600" fill="#191919">Forecast error reduced by 5 to 6% for two foods</text>
+<text x="36" y="83" font-size="19" fill="#5f6671">Best model against “price stays the same”, by forecast horizon</text>
+<line x1="84" x2="650" y1="340.2" y2="340.2" stroke="#5f6671"/>
+<text x="72.0" y="346.2" font-size="18" text-anchor="end" fill="#5f6671" >0%</text>
+<line x1="84" x2="650" y1="231.1" y2="231.1" stroke="#e8eaee"/>
+<text x="72.0" y="237.1" font-size="18" text-anchor="end" fill="#5f6671" >5%</text>
+<line x1="84" x2="650" y1="122.0" y2="122.0" stroke="#e8eaee"/>
+<text x="72.0" y="128.0" font-size="18" text-anchor="end" fill="#5f6671" >10%</text>
+<text x="104.0" y="394.0" font-size="18" text-anchor="middle" fill="#5f6671" >1 day</text>
+<text x="279.3" y="394.0" font-size="18" text-anchor="middle" fill="#5f6671" >7 days</text>
+<text x="454.7" y="394.0" font-size="18" text-anchor="middle" fill="#5f6671" >14 days</text>
+<text x="630.0" y="394.0" font-size="18" text-anchor="middle" fill="#5f6671" >28 days</text>
+<polyline points="104.0,340.2 279.3,226.7 454.7,204.9 630.0,146.0" fill="none" stroke="#257de0" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="104.0" cy="340.2" r="6.5" fill="#ffffff" stroke="#257de0" stroke-width="3"/>
+<circle cx="279.3" cy="226.7" r="6.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="454.7" cy="204.9" r="6.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="630.0" cy="146.0" r="6.5" fill="#ffffff" stroke="#257de0" stroke-width="3"/>
+<text x="648.0" y="152.0" font-size="19" text-anchor="start" fill="#191919" >Shallot</text>
+<polyline points="104.0,342.4 279.3,224.5 454.7,209.3 630.0,224.5" fill="none" stroke="#f47230" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="104.0" cy="342.4" r="6.5" fill="#ffffff" stroke="#f47230" stroke-width="3"/>
+<circle cx="279.3" cy="224.5" r="6.5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<circle cx="454.7" cy="209.3" r="6.5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<circle cx="630.0" cy="224.5" r="6.5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<text x="648.0" y="230.5" font-size="19" text-anchor="start" fill="#191919" >Red chili</text>
+<circle cx="91" cy="422" r="6" fill="#5f6671"/>
+<text x="106.0" y="428.0" font-size="18" text-anchor="start" fill="#5f6671" >p &lt; 0.05</text>
+<circle cx="221" cy="422" r="5.5" fill="#ffffff" stroke="#5f6671" stroke-width="2.5"/>
+<text x="236.0" y="428.0" font-size="18" text-anchor="start" fill="#5f6671" >not significant</text>
+<text x="384.0" y="428.0" font-size="18" text-anchor="start" fill="#5f6671" >No gain for rice and cooking oil</text>
+</svg>

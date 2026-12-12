@@ -1,88 +1,84 @@
-<img src="./assets/banner-animated.svg" alt="Nanda Gustisyah Putra Pratama: AI Engineer, Machine Learning, Software Engineer" width="100%" />
+<img src="assets/header.svg" alt="Nanda Gustisyah Putra Pratama. Machine learning and full-stack development. Information Systems, Universitas Negeri Surabaya, Indonesia." width="100%">
 
-<p align="center">
-  🤖 Machine Learning | 🛡️ LLM Safety Evaluation | 📊 Data Analytics | 🌐 Web Development
-</p>
+I am an Information Systems student at Universitas Negeri Surabaya, Indonesia. I build forecasting and evaluation pipelines and the web applications that put their results in front of users. I have also studied Big Data Analytics and Distributed Systems as an exchange student at INTI International University, Malaysia.
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/nanda-gustisyah"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
-  <a href="https://huggingface.co/NandaGPR"><img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" /></a>
-</p>
+I am looking for internships and junior roles in machine learning and software engineering.
 
-<img src="./assets/divider-animated.svg" alt="" width="100%" />
+[LinkedIn](https://www.linkedin.com/in/nanda-gustisyah) &nbsp;·&nbsp; [Hugging Face](https://huggingface.co/NandaGPR)
 
-## 👨‍💻 About me
+## Selected projects
 
-Information Systems student at Universitas Negeri Surabaya (UNESA), Indonesia. I work on machine learning, LLM safety evaluation, and data-driven web applications.
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/NANDAGPP/forecastforlyfe">
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="assets/forecastforlyfe-dark.svg">
+<img src="assets/forecastforlyfe-light.svg" alt="VaR backtest: 14 of 274 test days had a loss beyond the 95% limit, against 13.7 expected" width="100%">
+</picture>
+</a>
 
-- 🎓 Exchange student at INTI International University, Malaysia (Big Data Analytics, Distributed Systems)
-- 📍 Based in Surabaya, Indonesia
-- 💼 Open to internships and junior roles in AI/ML and software engineering
+### [Forecastforlyfe](https://github.com/NANDAGPP/forecastforlyfe)
 
-<img src="./assets/divider-animated.svg" alt="" width="100%" />
+Next-day price forecasts and portfolio risk estimates for three cryptocurrencies, from model training to a deployed web application. Undergraduate thesis project. Testing found no significant accuracy gain over a naive forecast, and the application says so.
 
-## 🚀 Featured projects
+Python, PyTorch, XGBoost, FastAPI, Next.js, PostgreSQL
 
-| Project | What it is | Stack |
+[Live application](https://forecatforlyfe-app.vercel.app) (in Indonesian)
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/NANDAGPP/PIHPS-forecast">
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="assets/pihps-dark.svg">
+<img src="assets/pihps-light.svg" alt="Forecast error reduction for shallot and red chili by horizon, about 5 to 6 percent at 7 and 14 days" width="100%">
+</picture>
+</a>
+
+### [PIHPS Forecast](https://github.com/NANDAGPP/PIHPS-forecast)
+
+Food price forecasts for 34 Indonesian provinces, 1 to 28 days ahead. Covers data cleaning, walk-forward backtesting, prediction intervals, and an HTTP service. Includes a property-based test for data leakage.
+
+Rust, Polars, axum, Docker, GitHub Actions
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/NANDAGPP/peminjaman-bina-marga">
+<img src="assets/sipina.png" alt="SIPINA homepage with vehicle, motorcycle, and room categories" width="100%">
+</a>
+
+### [SIPINA](https://github.com/NANDAGPP/peminjaman-bina-marga)
+
+Vehicle and meeting room booking for the East Java Provincial Public Works and Highways Agency. I was the full-stack developer in a team of six. Row locking and repeated overlap checks prevent double bookings.
+
+React, TypeScript, PHP, MySQL, PostgreSQL
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/NANDAGPP/indosafe-adv">
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="assets/indosafe-dark.svg">
+<img src="assets/indosafe-light.svg" alt="Preliminary attack success rates by technique and language variant on one 9B model" width="100%">
+</picture>
+</a>
+
+### [IndoSafe-Adv](https://github.com/NANDAGPP/indosafe-adv)
+
+Adversarial safety benchmark for language models in Indonesian, Javanese, and code-switched text. In progress: the first run covers one model and 20 goals, with translations still awaiting native-speaker review.
+
+Python, LLM evaluation, [gated dataset](https://huggingface.co/datasets/NandaGPR/indosafe-adv)
+</td>
+</tr>
+</table>
+
+## Publication
+
+Pratama, N. G. P., & Utami, A. W. "Cryptocurrency Price Forecasting with A Multi-Model Ensemble and Portfolio Risk Assessment Using Filtered Historical Simulation." *Equivalent: Jurnal Ilmiah Sosial Teknik*, 8(6), 2026. Accepted for publication.
+
+## Skills
+
+| Area | Used in the projects above | Also worked with |
 | --- | --- | --- |
-| [IndoSafe-Adv](https://github.com/NANDAGPP/indosafe-adv) | Jailbreak safety benchmark for LLMs in Indonesian, Javanese, and code-switching, with a gated [Hugging Face dataset](https://huggingface.co/datasets/NandaGPR/indosafe-adv) | Python, LLM evaluation, statistics |
-| [Forecastforlyfe](https://github.com/NANDAGPP/forecastforlyfe) | Undergraduate thesis app: next-day price forecasts and portfolio Value at Risk for BTC, ETH, and BNB. The calculation engine implements my paper accepted in Equivalent: Jurnal Ilmiah Sosial Teknik (SINTA 2) · [live](https://forecatforlyfe-app.vercel.app) | Next.js, TypeScript, FastAPI, PyTorch, XGBoost |
-| [Asset lending system](https://github.com/NANDAGPP/peminjaman-bina-marga) | Asset lending and issue reporting system for the East Java Public Works office (Dinas PU Bina Marga) | React, TypeScript, Vite, Tailwind CSS, Vitest |
-
-<img src="./assets/divider-animated.svg" alt="" width="100%" />
-
-## 🛠️ Tech stack
-
-<p align="center"><b>Machine learning and data</b></p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
-  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow" />
-  <img src="https://img.shields.io/badge/XGBoost-1E88E5?style=for-the-badge" alt="XGBoost" />
-  <img src="https://img.shields.io/badge/statsmodels-0D47A1?style=for-the-badge" alt="statsmodels" />
-  <img src="https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white" alt="PySpark" />
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL" />
-</p>
-
-<p align="center"><b>Visualization and BI</b></p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge" alt="Matplotlib" />
-  <img src="https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white" alt="Plotly" />
-  <img src="https://img.shields.io/badge/Tableau-1F457E?style=for-the-badge" alt="Tableau" />
-  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge" alt="Power BI" />
-</p>
-
-<p align="center"><b>Web</b></p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask" />
-</p>
-
-<p align="center"><b>Tools</b></p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
-  <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" />
-  <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama" />
-</p>
-
-<img src="./assets/divider-animated.svg" alt="" width="100%" />
-
-## 📫 Contact
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/nanda-gustisyah"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
-  <a href="https://huggingface.co/NandaGPR"><img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" /></a>
-</p>
+| Machine learning and data | Python, PyTorch, XGBoost, scikit-learn, pandas, NumPy, Polars | TensorFlow, PySpark, statsmodels |
+| Backend | FastAPI, Rust, PHP, PostgreSQL, MySQL | Flask |
+| Frontend | TypeScript, React, Next.js, Tailwind CSS | |
+| Tools | Git, GitHub Actions, Docker, Linux, Vercel, Ollama | Tableau, Power BI |
