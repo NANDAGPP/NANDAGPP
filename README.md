@@ -20,7 +20,7 @@ I am looking for internships and junior roles in machine learning and software e
 
 ### [Forecastforlyfe](https://github.com/NANDAGPP/forecastforlyfe)
 
-Next-day price forecasts and portfolio risk estimates for three cryptocurrencies, from model training to a deployed web application. Undergraduate thesis project. Testing found no significant accuracy gain over a naive forecast, and the application says so.
+Next-day price forecasts and portfolio risk estimates for three cryptocurrencies, from model training to a deployed web application. Undergraduate thesis project. In testing, the ensemble showed no significant accuracy gain over a naive forecast.
 
 Python, PyTorch, XGBoost, FastAPI, Next.js, PostgreSQL
 
@@ -44,7 +44,7 @@ Rust, Polars, axum, Docker, GitHub Actions
 <tr>
 <td width="50%" valign="top">
 <a href="https://github.com/NANDAGPP/peminjaman-bina-marga">
-<img src="assets/sipina.png" alt="SIPINA homepage with vehicle, motorcycle, and room categories" width="100%">
+<img src="assets/sipina-homepage.png" alt="SIPINA homepage with vehicle, motorcycle, and room categories" width="100%">
 </a>
 
 ### [SIPINA](https://github.com/NANDAGPP/peminjaman-bina-marga)
